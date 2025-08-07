@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36401.2 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Challenge Lab 5.1", "Challenge Lab 5.1.csproj", "{834D4032-C76E-4E0B-B316-92838E4C8BF3}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{834D4032-C76E-4E0B-B316-92838E4C8BF3}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{834D4032-C76E-4E0B-B316-92838E4C8BF3}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{834D4032-C76E-4E0B-B316-92838E4C8BF3}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{834D4032-C76E-4E0B-B316-92838E4C8BF3}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {425E356E-AABF-4BC4-94C2-EE326802B1C1}
+	EndGlobalSection
+EndGlobal
